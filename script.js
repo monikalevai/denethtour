@@ -95,6 +95,8 @@ $$('[data-wa]').forEach(a => {
   const days = $$('.day'), photos = $$('.stage figure'), segs = $$('.seg'), pins = $$('.pin');
   const stops = [[0, 1], [1, 2], [1, 3], [3, 4], [4, 5], [5, 6], [6, 7, 0]]; /* pins lit per day */
   const show = n => {
+    /* halfway through the tour, start loading the photos that come after it */
+    if (n > 1) $$('.custom img, .transfers-photo img').forEach(i => i.loading = 'eager');
     days.forEach((d, i) => d.classList.toggle('on', i === n));
     photos.forEach((p, i) => p.classList.toggle('on', i === n));
     segs.forEach((s, i) => { s.classList.toggle('done', i < n); s.classList.toggle('now', i === n); });
