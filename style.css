@@ -308,7 +308,7 @@ p{text-wrap:pretty}
   .hero{--base:.485}
   .explore{grid-template-columns:1fr;padding-left:0}
   .explore-copy{padding:var(--gap) var(--pad) 48px}
-  .explore-photo{height:auto;margin:0 0 0 var(--pad)}
+  .explore-photo{height:auto;margin:0}
   .explore-photo img{aspect-ratio:4/5}
   .services{grid-template-columns:1fr 1fr}
   .colors{grid-template-columns:1fr 1fr;grid-template-rows:64vw 100vw 50vw 64vw}
@@ -321,10 +321,11 @@ p{text-wrap:pretty}
   .transfers-photo::after{background:linear-gradient(rgba(15,13,10,.76),rgba(15,13,10,.28) 42%,transparent 55%,rgba(15,13,10,.92) 80%)}
   .tour{display:block}
   .stage{height:44svh;min-height:290px;z-index:2;border-bottom:1px solid var(--line);background:var(--ink)}
-  .stage-photos{inset:0 40% 0 0}
+  .stage-photos{inset:0 42% 0 0}
   .stage figcaption{bottom:14px;font-size:1.200rem}
-  .map{height:calc(100% - 28px);bottom:14px;right:max(10px,calc(20% - 21svh*.6))}
-  .pin text{display:none;font-size:27px;stroke-width:7px}
+  .map{left:58%;right:0;top:0;bottom:0;width:42%;height:100%;padding:14px 12px;overflow:hidden}
+  .pin.p-Negombo text{text-anchor:start;transform:translate(6px,-30px)}
+  .pin text{display:none;font-size:26px;stroke-width:7px}
   .pin.now text{display:block}
   .days{padding:64px var(--pad) var(--gap)}
   .day{padding:44px 0;min-height:42svh}
@@ -346,6 +347,9 @@ p{text-wrap:pretty}
 @media (max-width:640px){
   body{font-size:1.0625rem}
   .site-header{padding-block:12px}
+  .stage-photos{right:54%}
+  .stage figcaption{left:14px;font-size:1.050rem;white-space:nowrap}
+  .map{left:46%;width:54%}
   .brand img{height:48px}
   .hero{--w:max(100vw,165svh);--t:calc(max(100svh,640px) - var(--h))}
   .hero-art{left:calc(50vw - var(--w)*.645)}
