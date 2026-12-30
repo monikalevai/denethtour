@@ -5,7 +5,7 @@
    also update the footer and "telephone" in index.html.
 ------------------------------------------------------------------- */
 const WHATSAPP_NUMBER = '94710811309';
-const CAROUSEL_SECONDS = 4.5;
+const CAROUSEL_SECONDS = 3.5;
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
