@@ -202,6 +202,8 @@ p{text-wrap:pretty}
 .meet-copy{position:relative;z-index:1}
 .meet-copy p:not(.meet-sub){color:var(--mist);max-width:36em}
 .meet-copy p+p:not(.meet-sub){margin-top:14px}
+/* Deneth's promise closes the biography */
+.meet-copy p:not(.meet-sub):last-child{margin-top:26px;color:var(--gold);font-style:italic;font-size:1.260rem;line-height:1.5;max-width:30em}
 .meet-copy .lead{color:var(--ivory)!important;font-size:1.200rem;line-height:1.55}
 .track{--sw:clamp(220px,25vw,400px);position:relative;height:calc(var(--sw)*1.340);perspective:1300px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 .track.drag{cursor:grabbing}
